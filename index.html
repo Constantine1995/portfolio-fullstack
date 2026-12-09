@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Константин Лихачов — Full-stack-разработчик · AI-интеграции</title>
+  <meta name="description" content="Портфолио Константина Лихачова. Веб-приложения, REST API, Telegram-боты, интеграции маркетплейсов и AI-сервисы.">
+  <meta property="og:title" content="Константин Лихачов — Full-stack-разработчик · AI-интеграции">
+  <meta property="og:description" content="Разрабатываю веб-приложения, REST API, Telegram-ботов и интеграции с маркетплейсами. Внедряю LLM и ML в бизнес-процессы.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a href="#top" class="logo"><span class="logo__mark" aria-hidden="true">K</span><span>constantine<span class="logo__suffix">.dev</span></span></a>
+    <nav class="nav" aria-label="Разделы портфолио">
+      <a href="#experience">Опыт</a>
+      <a href="#projects">Пет-проекты</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero container" aria-labelledby="hero-title">
+    <div class="hero__layout">
+      <div class="hero__identity">
+        <p class="eyebrow hero__label">Портфолио</p>
+        <h1 class="hero__name" id="hero-title">Константин</h1>
+        <p class="hero__role">Full-stack-разработчик · AI-интеграции</p>
+      </div>
+
+      <dl class="hero__experience" aria-label="Коммерческий опыт по направлениям">
+        <div>
+          <dt>Веб-разработка и интеграции</dt>
+          <dd><strong>≈3</strong> года</dd>
+        </div>
+        <div>
+          <dt>iOS-разработка</dt>
+          <dd><strong>4,5</strong> года</dd>
+        </div>
+      </dl>
+
+      <div class="hero__copy">
+        <p class="hero__intro">
+          Разрабатываю продукты полного цикла — от сбора данных и бэкенда до веб-интерфейсов,
+          Telegram-ботов и интеграций. Работаю с e-commerce, фулфилментом и аналитикой маркетплейсов.
+          Внедряю LLM и ML — от ответов на отзывы до прогнозирования норм сборки на складе.
+          Ежедневно работаю с Claude Code и MCP.
+        </p>
+        <p class="hero__intro">
+          В iOS работал над продуктовыми и аутсорсинговыми проектами — финансовыми приложениями,
+          соцсетями, медицинскими и образовательными сервисами, а также приложениями с рецептами.
+        </p>
+
+        <div class="contacts-inline">
+          <a href="mailto:constantine.likhachov@mail.ru">constantine.likhachov@mail.ru</a>
+          <a href="https://t.me/shf958" target="_blank" rel="noopener">Telegram @shf958 <span class="arr">↗</span></a>
+          <a href="https://github.com/Constantine1995" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
+        </div>
+      </div>
+    </div>
+
+    <section class="skills" aria-labelledby="skills-title">
+      <h2 class="eyebrow eyebrow--section" id="skills-title">Стек</h2>
+      <dl class="stack">
+        <dt>Языки</dt>
+        <dd>PHP · Python · TypeScript · SQL</dd>
+        <dt>Бэкенд</dt>
+        <dd>Laravel · FastAPI · REST API · Inertia.js · Queues / Horizon</dd>
+        <dt>Фронтенд</dt>
+        <dd>Vue 3 · React · TypeScript</dd>
+        <dt>iOS</dt>
+        <dd>Swift · Objective-C · SwiftUI · UIKit · Combine · RxSwift · async/await · Core Data · Firebase · StoreKit · MVVM · VIPER · TCA</dd>
+        <dt>ИИ</dt>
+        <dd>LangGraph · LangChain · LlamaIndex · LiteLLM · RAG · OpenAI / DeepSeek API · Ollama · MCP · Claude Code</dd>
+        <dt>Данные</dt>
+        <dd>PostgreSQL · pgvector · MySQL · Redis · Chroma</dd>
+        <dt>ML</dt>
+        <dd>CatBoost · инференс через FastAPI</dd>
+        <dt>Интеграции</dt>
+        <dd>Wildberries · Ozon · Яндекс Маркет · МойСклад · 1С</dd>
+        <dt>Инфраструктура</dt>
+        <dd>Docker · Docker Compose · Git</dd>
+      </dl>
+    </section>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="container" aria-labelledby="experience-title">
+    <h2 class="eyebrow eyebrow--section" id="experience-title">Коммерческий опыт</h2>
+
+    <article class="project project--commercial" id="maomao">
+      <header>
+        <h3 class="project__title">ООО «Мао Мао»</h3>
+        <p class="project__role">Backend (Laravel) / AI-интеграции</p>
+        <p class="project__period"><time datetime="2025-11">Ноябрь 2025</time> — <time datetime="2026-08">август 2026</time> <span>· 10 мес.</span></p>
+      </header>
+
+      <p class="project__lead">ERP-система управления складом, фулфилментом и продажами на Wildberries, Ozon и Яндекс Маркете.</p>
+
+      <ul class="project__list">
+        <li><b>LLM</b> — DeepSeek API в модуле отзывов, генерация ответов на потоке, системные промпты для единого тона и формата, контроль качества.</li>
+        <li><b>ML</b> — прогнозирование норм сборки и приёмки. Модель CatBoost работает в отдельном FastAPI-сервисе, Laravel вызывает её для прогнозов.</li>
+        <li><b>MCP</b> — Laravel Boost в аналитическом проекте. Агент получает логи и схему БД через инструменты, что сокращает объём контекста и ускоряет отладку.</li>
+        <li><b>Интеграции</b> с Wildberries, Ozon и МойСкладом для остатков, цен, заказов, возвратов и тарифов логистики. Ограничение частоты запросов и повторные попытки при сбоях.</li>
+        <li><b>REST API</b> для терминалов сбора данных (приёмка, сборка и стикеровка), биллинг клиентов фулфилмента с автоматической генерацией актов.</li>
+        <li><b>Фронтенд</b> — SPA-магазин на Vue 3 и React поверх Bagisto, калькулятор стоимости фулфилмента.</li>
+      </ul>
+
+      <ul class="tags" aria-label="Стек">
+        <li>Laravel</li><li>FastAPI</li><li>CatBoost</li><li>DeepSeek API</li><li>Laravel Boost</li>
+        <li>REST API</li><li>МойСклад</li><li>Vue 3</li><li>React</li><li>Bagisto</li>
+      </ul>
+
+      <div class="gallery" role="group" aria-label="Скриншоты MAOMAO ERP">
+        <ul class="gallery__thumbs" aria-label="Кадры">
+          <li>
+            <a href="assets/maomao-erp/fbs-orders-overview.png">
+              <img src="assets/maomao-erp/fbs-orders-overview.png" width="2744" height="1920" alt="" loading="lazy" decoding="async">
+              <span>Обзор заказов FBS</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/fbs-picking-tasks.png">
+              <img src="assets/maomao-erp/fbs-picking-tasks.png" width="2626" height="1778" alt="" loading="lazy" decoding="async">
+              <span>Задания на сборку FBS</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/receiving-tasks.png">
+              <img src="assets/maomao-erp/receiving-tasks.png" width="2822" height="1794" alt="" loading="lazy" decoding="async">
+              <span>Задания на приёмку</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/receiving-log.png">
+              <img src="assets/maomao-erp/receiving-log.png" width="2916" height="1944" alt="" loading="lazy" decoding="async">
+              <span>Журнал приёмки</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/label-printing.png">
+              <img src="assets/maomao-erp/label-printing.png" width="2822" height="1816" alt="" loading="lazy" decoding="async">
+              <span>Печать этикеток</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/packaging-materials.png">
+              <img src="assets/maomao-erp/packaging-materials.png" width="3396" height="1594" alt="" loading="lazy" decoding="async">
+              <span>Упаковочные материалы и потребность</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/pricing-table.png">
+              <img src="assets/maomao-erp/pricing-table.png" width="3830" height="1970" alt="" loading="lazy" decoding="async">
+              <span>Таблица расчёта цен</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/ai-review-replies.png">
+              <img src="assets/maomao-erp/ai-review-replies.png" width="3772" height="1966" alt="" loading="lazy" decoding="async">
+              <span>ИИ-ответы на отзывы</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/warehouse-workers.png">
+              <img src="assets/maomao-erp/warehouse-workers.png" width="2734" height="1962" alt="" loading="lazy" decoding="async">
+              <span>Исполнители на складе</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/worker-statistics.png">
+              <img src="assets/maomao-erp/worker-statistics.png" width="3406" height="1590" alt="" loading="lazy" decoding="async">
+              <span>Статистика исполнителей</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/maomao-erp/stores-and-accounts.png">
+              <img src="assets/maomao-erp/stores-and-accounts.png" width="3392" height="1592" alt="" loading="lazy" decoding="async">
+              <span>Магазины и кабинеты маркетплейсов</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="project project--commercial" id="elmikeev">
+      <header>
+        <h3 class="project__title">Elmikeev Analytics</h3>
+        <p class="project__role">Backend (Laravel) / AI-интеграции</p>
+        <p class="project__period"><time datetime="2024-09">Сентябрь 2024</time> — <time datetime="2025-11">ноябрь 2025</time> <span>· 1 год 3 мес.</span></p>
+      </header>
+
+      <p class="project__lead">Сервис синхронизации и аналитики данных Wildberries и Ozon для продавцов.</p>
+      <p class="project__text">
+        Продавцы оценивают прибыльность товаров, сравнивают рекламные кампании и настраивают сигналы
+        по остаткам, расходам и другим метрикам.
+      </p>
+
+      <ul class="project__list">
+        <li><b>LLM</b> — OpenAI API для прогнозирования продаж и рекомендаций по ценам. По оценке заказчика, выручка клиентов выросла на 15–20%.</li>
+        <li><b>ETL</b> — сбор и нормализация данных из Ozon, Wildberries, Яндекс Метрики, 1С, системы «МойСклад», Google Drive и файлов Excel/CSV.</li>
+        <li><b>Производительность</b> — индексы и EXPLAIN ANALYZE, очереди в Horizon и Redis, планирование задач через Laravel Scheduler.</li>
+        <li><b>Рефакторинг legacy</b> — Service Layer, Repository и Factory, модульные и функциональные тесты.</li>
+      </ul>
+
+      <ul class="tags" aria-label="Стек">
+        <li>Laravel</li><li>Laravel Horizon</li><li>Laravel Scheduler</li><li>Redis</li>
+        <li>OpenAI API</li><li>Wildberries</li><li>Ozon</li>
+      </ul>
+
+      <div class="gallery" role="group" aria-label="Скриншоты Elmikeev Analytics">
+        <ul class="gallery__thumbs" aria-label="Кадры">
+          <li>
+            <a href="assets/elmikeev/sales-overview.png">
+              <img src="assets/elmikeev/sales-overview.png" width="3200" height="1800" alt="" loading="lazy" decoding="async">
+              <span>Обзор продаж, выручки и маржи</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/elmikeev/product-metrics.png">
+              <img src="assets/elmikeev/product-metrics.png" width="3396" height="1710" alt="" loading="lazy" decoding="async">
+              <span>Сводка продаж и метрики по товарам</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/elmikeev/unit-economics.png">
+              <img src="assets/elmikeev/unit-economics.png" width="3396" height="1718" alt="" loading="lazy" decoding="async">
+              <span>Юнит-экономика по товарам</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/elmikeev/abc-analysis.png">
+              <img src="assets/elmikeev/abc-analysis.png" width="3392" height="1708" alt="" loading="lazy" decoding="async">
+              <span>ABC-анализ выручки и маржи</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/elmikeev/ad-campaigns.png">
+              <img src="assets/elmikeev/ad-campaigns.png" width="3390" height="1726" alt="" loading="lazy" decoding="async">
+              <span>Аналитика рекламных кампаний</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/elmikeev/signal-settings.png">
+              <img src="assets/elmikeev/signal-settings.png" width="3410" height="1712" alt="" loading="lazy" decoding="async">
+              <span>Настройки сигналов Wildberries</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="project project--commercial" id="4service">
+      <header>
+        <h3 class="project__title">4service</h3>
+        <p class="project__role">Junior Backend (Laravel / Yii2)</p>
+        <p class="project__period"><time datetime="2023-12">Декабрь 2023</time> — <time datetime="2024-07">июль 2024</time> <span>· 8 мес.</span></p>
+      </header>
+
+      <ul class="project__list">
+        <li>Конструктор динамических форм для анкет, доработка модулей на Yii2.</li>
+        <li>API для мобильного приложения, фоновая обработка через Laravel Queue.</li>
+        <li>Оптимизация запросов, PHPUnit с покрытием 80%+.</li>
+      </ul>
+
+      <ul class="tags" aria-label="Стек">
+        <li>Laravel</li><li>Yii2</li><li>PHPUnit</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ PET PROJECTS ============ -->
+  <section id="projects" class="container" aria-labelledby="projects-title">
+    <h2 class="eyebrow eyebrow--section" id="projects-title">Пет-проекты</h2>
+
+    <!-- ---------- Homefinder ---------- -->
+    <article class="project">
+      <h3 class="project__title">Homefinder</h3>
+      <div class="project__links">
+        <a href="https://github.com/Constantine1995/Homefinder" target="_blank" rel="noopener">github.com/Constantine1995/Homefinder <span class="arr">↗</span></a>
+      </div>
+
+      <p class="project__lead">ИИ-менеджер продаж для застройщика. Telegram-бот и чат на сайте.</p>
+
+      <div class="gallery" role="group" aria-label="Скриншоты Homefinder">
+        <ul class="gallery__thumbs" aria-label="Кадры">
+          <li>
+            <a href="assets/homefinder/demo-site-widget.png">
+              <img src="assets/homefinder/demo-site-widget.png" width="1440" height="900" alt="" loading="lazy" decoding="async">
+              <span>Демо-сайт с чат-виджетом</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/homefinder/apartment-catalog.png">
+              <img src="assets/homefinder/apartment-catalog.png" width="2890" height="1950" alt="" loading="lazy" decoding="async">
+              <span>Каталог квартир</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/homefinder/natural-language-search.png">
+              <img src="assets/homefinder/natural-language-search.png" width="2776" height="1952" alt="" loading="lazy" decoding="async">
+              <span>Поиск квартир по тексту</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/homefinder/telegram-apartment-search.png">
+              <img src="assets/homefinder/telegram-apartment-search.png" width="1440" height="965" alt="" loading="lazy" decoding="async">
+              <span>Telegram · подбор квартир</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/homefinder/telegram-mortgage.png">
+              <img src="assets/homefinder/telegram-mortgage.png" width="1440" height="972" alt="" loading="lazy" decoding="async">
+              <span>Telegram · расчёт ипотеки</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/homefinder/manager-inbox.png">
+              <img src="assets/homefinder/manager-inbox.png" width="1440" height="900" alt="" loading="lazy" decoding="async">
+              <span>Диалоги и лиды менеджера</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/homefinder/test-chat.png">
+              <img src="assets/homefinder/test-chat.png" width="1440" height="900" alt="" loading="lazy" decoding="async">
+              <span>Тестовый чат</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/homefinder/statistics.png">
+              <img src="assets/homefinder/statistics.png" width="1440" height="900" alt="" loading="lazy" decoding="async">
+              <span>Статистика обращений</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/homefinder/agent-evaluation.png">
+              <img src="assets/homefinder/agent-evaluation.png" width="1736" height="1312" alt="" loading="lazy" decoding="async">
+              <span>Оценка качества агента</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <p class="project__text">
+        Агент в Telegram и на сайте подбирает квартиры, считает ипотеку, отвечает на вопросы
+        по базе знаний и передаёт готовый лид в отдел продаж. Агент — на Python и LangGraph,
+        кабинет для сотрудников — на Laravel + Vue.
+      </p>
+
+      <blockquote class="project__quote">
+        Главное требование к агенту в продажах — не ошибаться в цифрах. Поэтому цены и цифры модель
+        берёт только из инструментов, а верификатор в коде проверяет каждое число в ответе.
+      </blockquote>
+
+      <ul class="project__list">
+        <li><b>Подбор квартир</b> по запросу покупателя в свободной форме и расчёт ипотеки.</li>
+        <li><b>База знаний:</b> гибридный RAG с реранкером — Recall@5 0,96.</li>
+        <li><b>Без выдуманных цифр:</b> данные только из инструментов + проверка каждого числа в ответе.</li>
+        <li><b>Оценка качества:</b> агент замеряется на размеченных наборах и симуляторе покупателя.</li>
+        <li><b>Лиды:</b> передача заявки в отдел продаж, кабинет на Laravel + Vue.</li>
+      </ul>
+
+      <ul class="tags">
+        <li>Python 3.12</li><li>FastAPI</li><li>LangGraph</li><li>Pydantic</li><li>LiteLLM</li>
+        <li>PostgreSQL</li><li>pgvector</li><li>Laravel</li><li>Vue</li><li>Telegram-бот</li>
+      </ul>
+    </article>
+
+    <!-- ---------- Линия ---------- -->
+    <article class="project">
+      <h3 class="project__title">Линия</h3>
+      <!-- Если появится ссылка на репозиторий/демо — раскомментируй:
+      <div class="project__links">
+        <a href="https://github.com/Constantine1995/..." target="_blank" rel="noopener">github <span class="arr">↗</span></a>
+      </div>
+      -->
+
+      <p class="project__lead">Веб-приложение для спортивного клуба: корты, групповые занятия, расписание.</p>
+
+      <div class="gallery" role="group" aria-label="Скриншоты проекта Линия">
+        <ul class="gallery__thumbs" aria-label="Кадры">
+          <li>
+            <a href="assets/liniya/home.png">
+              <img src="assets/liniya/home.png" width="1440" height="900" alt="" loading="lazy" decoding="async">
+              <span>Главная страница клуба</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/liniya/court-schedule.png">
+              <img src="assets/liniya/court-schedule.png" width="1440" height="900" alt="" loading="lazy" decoding="async">
+              <span>Расписание кортов</span>
+            </a>
+          </li>
+          <li>
+            <a href="assets/liniya/manager-calendar.png">
+              <img src="assets/liniya/manager-calendar.png" width="1440" height="900" alt="" loading="lazy" decoding="async">
+              <span>Календарь менеджера</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <p class="project__text">
+        Клиенты бронируют корты и записываются на групповые занятия, тренеры отмечают посещаемость,
+        а менеджеры управляют расписанием и обслуживанием кортов. Бэкенд на Laravel, фронтенд на
+        React + TypeScript, всё окружение поднимается через Docker Compose.
+      </p>
+
+      <ul class="project__list">
+        <li><b>Клиенты:</b> бронирование кортов и запись на групповые занятия.</li>
+        <li><b>Тренеры:</b> отметка посещаемости.</li>
+        <li><b>Менеджеры:</b> управление расписанием и обслуживанием кортов.</li>
+      </ul>
+
+      <ul class="tags">
+        <li>PHP 8.3</li><li>Laravel 13</li><li>MySQL 8.4</li><li>Redis</li>
+        <li>React 19</li><li>TypeScript</li><li>MUI</li><li>Docker Compose</li>
+      </ul>
+    </article>
+
+    <!-- ---------- RAG-local ---------- -->
+    <article class="project">
+      <h3 class="project__title">RAG-local</h3>
+      <div class="project__links">
+        <a href="https://github.com/Constantine1995/RAG-local" target="_blank" rel="noopener">github.com/Constantine1995/RAG-local <span class="arr">↗</span></a>
+      </div>
+
+      <p class="project__lead">Вопросы по своим документам — полностью локально, без внешних API.</p>
+
+      <p class="project__text">
+        Локальный RAG-пайплайн: индексирует PDF и тексты в векторное хранилище и отвечает через
+        локальную LLM — со ссылками на источники и оценкой релевантности каждого фрагмента.
+      </p>
+
+      <ul class="project__list">
+        <li><b>Индексация</b> PDF и текстов в Chroma, эмбеддинги multilingual-e5-base.</li>
+        <li><b>Генерация</b> через Ollama (qwen2.5:7b) — данные не покидают машину.</li>
+        <li><b>Прозрачность:</b> ссылки на источники и оценка релевантности каждого фрагмента.</li>
+        <li><b>Инженерия:</b> конфигурация через pydantic-settings, тесты на pytest.</li>
+      </ul>
+
+      <ul class="tags">
+        <li>Python</li><li>LlamaIndex</li><li>Ollama</li><li>qwen2.5:7b</li>
+        <li>multilingual-e5-base</li><li>Chroma</li><li>pydantic-settings</li><li>pytest</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ CONTACTS ============ -->
+  <section id="contacts" class="container contacts" aria-labelledby="contacts-title">
+    <h2 class="eyebrow eyebrow--section" id="contacts-title">Контакты</h2>
+    <div class="contacts__panel">
+      <p class="contacts__title">Открыт к удалённой работе — полная занятость или проекты.</p>
+      <div class="contacts-inline contacts-inline--big">
+        <a href="mailto:constantine.likhachov@mail.ru">constantine.likhachov@mail.ru</a>
+        <a href="https://t.me/shf958" target="_blank" rel="noopener">Telegram @shf958 <span class="arr">↗</span></a>
+        <a href="https://github.com/Constantine1995" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year">2026</span> Константин Лихачов</span>
+    <a href="#top">Наверх ↑</a>
+  </div>
+</footer>
+
+<template id="gallery-preview">
+  <figure class="gallery__preview">
+    <a class="gallery__stage">
+      <img alt="" loading="lazy" decoding="async">
+      <span class="gallery__zoom" aria-hidden="true">Увеличить</span>
+    </a>
+    <figcaption class="gallery__bar">
+      <span class="gallery__caption" aria-live="polite"></span>
+      <span class="gallery__controls">
+        <button type="button" data-step="-1" aria-label="Предыдущий кадр">←</button>
+        <button type="button" data-step="1" aria-label="Следующий кадр">→</button>
+      </span>
+    </figcaption>
+  </figure>
+</template>
+
+<dialog class="lightbox" id="lightbox" aria-label="Увеличенный скриншот">
+  <button class="lightbox__close" type="button" aria-label="Закрыть">×</button>
+  <img alt="">
+</dialog>
+</body>
+</html>
